@@ -1,0 +1,58 @@
+name: places
+description: "A new Flutter project using Flutter Map and Geolocator."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Fonts
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+
+  # State management
+  flutter_riverpod: ^2.6.1
+
+  # Files & Images
+  image_picker: ^1.2.0
+  file_picker: ^10.3.2
+
+  # Location & Maps
+  location: ^8.0.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  # Map packages
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.1
+
+  # Utilities
+  uuid: ^4.5.1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  sqflite: ^2.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    # Add your images here if needed
+    # - assets/images/
+
+  # Fonts example
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: fonts/Roboto-Regular.ttf
